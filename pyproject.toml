@@ -1,0 +1,18 @@
+[project]
+name = "pa2"
+version = "0.1.0"
+description = "UCF Computer Vision PA2:  Convolutional Neural Network (CNN) for Classification"
+authors = [
+    {name = "Ehsan Ayoubi",email = "ehsanayoubi2005@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "tensorboard (>=2.20.0,<3.0.0)",
+    "matplotlib (>=3.10.7,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
