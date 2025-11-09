@@ -1,4 +1,5 @@
-# PA2: CNN Digit Classifier
+# CNN Digit Classifier
+This project trains and tests a CNN digit classifier, developed as part of CAP 5415 – Computer Vision (Programming Assignment 2).
 
 ## Overview
 
